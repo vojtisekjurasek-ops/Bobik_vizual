@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BlockDisplayAccessor", "ZoomMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
